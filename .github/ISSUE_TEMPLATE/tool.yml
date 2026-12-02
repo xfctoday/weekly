@@ -47,14 +47,6 @@ body:
     validations:
       required: true
 
-  - type: input
-    id: pricing
-    attributes:
-      label: 定价（可选）
-      description: 免费 / 免费增值 / 付费，付费请注明大致价格
-    validations:
-      required: false
-
   - type: checkboxes
     id: confirm
     attributes:
