@@ -1,0 +1,61 @@
+name: 开源项目自荐
+description: 推荐一个开源项目（自己的或别人的）到周刊
+title: "【开源自荐】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！请认真填写以下内容，信息越完整，被周刊采纳的可能性越大。
+
+        > 标题请保持 `【开源自荐】项目名称` 的格式。
+
+  - type: input
+    id: project-name
+    attributes:
+      label: 项目名称
+      placeholder: 例如 Token 年鉴
+    validations:
+      required: true
+
+  - type: input
+    id: project-url
+    attributes:
+      label: 项目地址
+      description: GitHub / Gitee 等仓库链接，如有国内镜像请注明
+      placeholder: https://github.com/xxx/xxx
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 项目简介
+      description: 两三句话说清楚：这是什么、解决什么问题、有什么亮点
+    validations:
+      required: true
+
+  - type: input
+    id: demo-url
+    attributes:
+      label: 在线体验 / 演示地址（可选）
+      placeholder: https://
+    validations:
+      required: false
+
+  - type: input
+    id: license
+    attributes:
+      label: 开源协议（可选）
+      placeholder: 例如 MIT、Apache-2.0
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认事项
+      options:
+        - label: 我是项目作者，或已获得作者同意推荐
+        - label: 这不是营销软文，内容对周刊读者有参考价值
+    validations:
+      required: true

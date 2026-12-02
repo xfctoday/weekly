@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 周刊主页
+    url: https://github.com/xfctoday/weekly#readme
+    about: 查看全部已发布的周刊期号

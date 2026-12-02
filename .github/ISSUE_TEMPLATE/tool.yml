@@ -1,0 +1,65 @@
+name: 工具 / 资源自荐
+description: 推荐一个非开源的工具、网站或资源到周刊
+title: "【工具自荐】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！开源项目请使用「开源项目自荐」模板。
+
+        > 标题请保持 `【工具自荐】工具名称` 的格式。
+
+  - type: input
+    id: tool-name
+    attributes:
+      label: 工具名称
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tool-type
+    attributes:
+      label: 类型
+      options:
+        - 桌面软件
+        - 网页应用
+        - 浏览器扩展
+        - 手机应用
+        - 资源合集
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: tool-url
+    attributes:
+      label: 链接
+      description: 官网、下载页或在线地址
+      placeholder: https://
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 简介
+      description: 两三句话说清楚：这是什么、解决什么问题、有什么亮点
+    validations:
+      required: true
+
+  - type: input
+    id: pricing
+    attributes:
+      label: 定价（可选）
+      description: 免费 / 免费增值 / 付费，付费请注明大致价格
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认事项
+      options:
+        - label: 这不是营销软文，内容对周刊读者有参考价值
+    validations:
+      required: true

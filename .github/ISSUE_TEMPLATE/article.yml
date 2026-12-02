@@ -1,0 +1,40 @@
+name: 文章 / 链接推荐
+description: 推荐一篇值得周刊读者阅读的文章或网页
+title: "【文章推荐】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！推荐别人写的文章时，请注明原文出处。
+
+        > 标题请保持 `【文章推荐】文章标题` 的格式。
+
+  - type: input
+    id: article-title
+    attributes:
+      label: 文章标题
+    validations:
+      required: true
+
+  - type: input
+    id: article-url
+    attributes:
+      label: 原文链接
+      placeholder: https://
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推荐理由
+      description: 一两句话，说说为什么值得读
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: 作者 / 来源（可选）
+    validations:
+      required: false
