@@ -4,7 +4,7 @@
 
 内容大致包括：一周值得关注的科技动态、值得阅读的文章、好用的工具与开源项目，以及一点个人思考。
 
-欢迎投稿文章 / 软件 / 资源，请[提交 issue](issues/new)。
+欢迎投稿文章 / 软件 / 资源，请[提交 issue](https://github.com/xfctoday/weekly/issues)。
 
 ## 订阅方式
 
@@ -24,7 +24,7 @@ __十二月__
 
 ## 参与
 
-- 推荐内容：[提交 issue](issues/new)，附上链接和一句话推荐理由，被采纳后会在当期致谢
+- 推荐内容：[提交 issue](https://github.com/xfctoday/weekly/issues)，附上链接和一句话推荐理由，被采纳后会在当期致谢
 - 修正错误：发现错别字或链接失效，欢迎直接提交 Pull Request
 
 ## 授权
